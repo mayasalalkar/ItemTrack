@@ -1,0 +1,32 @@
+@model TransactionMaster
+
+@{
+    ViewData["Title"] = "Delete Transaction";
+}
+
+<h4>Delete Transaction</h4>
+<hr />
+
+<div class="card col-md-6">
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-4">Transaction No</dt>
+            <dd class="col-sm-8">@Model.TransactionNumber</dd>
+            <dt class="col-sm-4">Date</dt>
+            <dd class="col-sm-8">@Model.TransactionDate.ToString("dd-MMM-yyyy")</dd>
+            <dt class="col-sm-4">Item</dt>
+            <dd class="col-sm-8">@Model.Item?.ItemName</dd>
+            <dt class="col-sm-4">Type</dt>
+            <dd class="col-sm-8">@Model.TransactionType</dd>
+            <dt class="col-sm-4">Quantity</dt>
+            <dd class="col-sm-8">@Model.Quantity</dd>
+            <dt class="col-sm-4">Remarks</dt>
+            <dd class="col-sm-8">@Model.Remarks</dd>
+        </dl>
+        <form asp-action="Delete">
+            <input type="hidden" asp-for="Id" />
+            <button type="submit" class="btn btn-danger">Confirm Delete</button>
+            <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,51 @@
+@model IEnumerable<TransactionMaster>
+
+@{
+    ViewData["Title"] = "Transaction Master";
+}
+
+<h4>Transaction Master</h4>
+
+<p>
+    <a asp-action="Create" class="btn btn-primary btn-sm">Create New Transaction</a>
+</p>
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Transaction No</th>
+            <th>Date</th>
+            <th>Item</th>
+            <th>Type</th>
+            <th>Quantity</th>
+            <th>Remarks</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var txn in Model)
+        {
+            <tr>
+                <td>@txn.TransactionNumber</td>
+                <td>@txn.TransactionDate.ToString("dd-MMM-yyyy")</td>
+                <td>@txn.Item?.ItemName</td>
+                <td>
+                    @if (txn.TransactionType == TransactionType.Purchase)
+                    {
+                        <span class="badge bg-info">Purchase</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-warning">Sale</span>
+                    }
+                </td>
+                <td>@txn.Quantity</td>
+                <td>@txn.Remarks</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@txn.Id" class="btn btn-warning btn-sm">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@txn.Id" class="btn btn-danger btn-sm">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

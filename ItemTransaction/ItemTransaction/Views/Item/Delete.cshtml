@@ -1,0 +1,32 @@
+@model Item
+
+@{
+    ViewData["Title"] = "Delete Item";
+}
+
+<h4>Delete Item</h4>
+<hr />
+
+<div class="card col-md-6">
+    <div class="card-body">
+        <dl class="row">
+            <dt class="col-sm-4">Item Code</dt>
+            <dd class="col-sm-8">@Model.ItemCode</dd>
+            <dt class="col-sm-4">Item Name</dt>
+            <dd class="col-sm-8">@Model.ItemName</dd>
+            <dt class="col-sm-4">Description</dt>
+            <dd class="col-sm-8">@Model.Description</dd>
+            <dt class="col-sm-4">Quantity</dt>
+            <dd class="col-sm-8">@Model.Quantity</dd>
+            <dt class="col-sm-4">Price</dt>
+            <dd class="col-sm-8">@Model.Price.ToString("C")</dd>
+            <dt class="col-sm-4">Status</dt>
+            <dd class="col-sm-8">@(Model.IsActive ? "Active" : "Inactive")</dd>
+        </dl>
+        <form asp-action="Delete">
+            <input type="hidden" asp-for="Id" />
+            <button type="submit" class="btn btn-danger">Confirm Delete</button>
+            <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+        </form>
+    </div>
+</div>

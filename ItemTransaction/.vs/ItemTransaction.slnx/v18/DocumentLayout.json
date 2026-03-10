@@ -1,0 +1,369 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\itemtransaction.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\itemtransaction.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\controllers\\itemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\controllers\\itemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\interfaces\\itransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\interfaces\\itransactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\views\\item\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\views\\item\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\views\\item\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\views\\item\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\views\\transaction\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\views\\transaction\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\views\\transaction\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\views\\transaction\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\views\\transaction\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\views\\transaction\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\views\\transaction\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\views\\transaction\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\views\\item\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\views\\item\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\views\\item\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\views\\item\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\interfaces\\iitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\interfaces\\iitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\controllers\\transactioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\services\\itemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\services\\itemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\services\\transactionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\models\\transactionmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\models\\transactionmaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|c:\\users\\v-ykendre\\source\\repos\\common lib\\console test app\\itemtransaction\\itemtransaction\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4020CF6-A69F-B791-82A7-CA0DFCB54F94}|ItemTransaction\\ItemTransaction.csproj|solutionrelative:itemtransaction\\models\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ItemTransaction.csproj",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\ItemTransaction.csproj",
+              "RelativeDocumentMoniker": "ItemTransaction\\ItemTransaction.csproj",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\ItemTransaction.csproj",
+              "RelativeToolTip": "ItemTransaction\\ItemTransaction.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-07T11:24:34.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ItemController.cs",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Controllers\\ItemController.cs",
+              "RelativeDocumentMoniker": "ItemTransaction\\Controllers\\ItemController.cs",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Controllers\\ItemController.cs",
+              "RelativeToolTip": "ItemTransaction\\Controllers\\ItemController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:13:34.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ItemTransaction\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ItemTransaction\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T11:15:09.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\appsettings.json",
+              "RelativeDocumentMoniker": "ItemTransaction\\appsettings.json",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\appsettings.json",
+              "RelativeToolTip": "ItemTransaction\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-07T11:14:54.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ITransactionService.cs",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Interfaces\\ITransactionService.cs",
+              "RelativeDocumentMoniker": "ItemTransaction\\Interfaces\\ITransactionService.cs",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Interfaces\\ITransactionService.cs",
+              "RelativeToolTip": "ItemTransaction\\Interfaces\\ITransactionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:13:10.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Item\\Index.cshtml",
+              "RelativeDocumentMoniker": "ItemTransaction\\Views\\Item\\Index.cshtml",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Item\\Index.cshtml",
+              "RelativeToolTip": "ItemTransaction\\Views\\Item\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T11:13:53.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Item\\Create.cshtml",
+              "RelativeDocumentMoniker": "ItemTransaction\\Views\\Item\\Create.cshtml",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Item\\Create.cshtml",
+              "RelativeToolTip": "ItemTransaction\\Views\\Item\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T11:14:03.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Program.cs",
+              "RelativeDocumentMoniker": "ItemTransaction\\Program.cs",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Program.cs",
+              "RelativeToolTip": "ItemTransaction\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:15:03.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Transaction\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ItemTransaction\\Views\\Transaction\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Transaction\\Delete.cshtml",
+              "RelativeToolTip": "ItemTransaction\\Views\\Transaction\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T11:14:48.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Transaction\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ItemTransaction\\Views\\Transaction\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Transaction\\Edit.cshtml",
+              "RelativeToolTip": "ItemTransaction\\Views\\Transaction\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T11:14:41.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Transaction\\Create.cshtml",
+              "RelativeDocumentMoniker": "ItemTransaction\\Views\\Transaction\\Create.cshtml",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Transaction\\Create.cshtml",
+              "RelativeToolTip": "ItemTransaction\\Views\\Transaction\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T11:14:33.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Transaction\\Index.cshtml",
+              "RelativeDocumentMoniker": "ItemTransaction\\Views\\Transaction\\Index.cshtml",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Transaction\\Index.cshtml",
+              "RelativeToolTip": "ItemTransaction\\Views\\Transaction\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T11:14:24.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Item\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ItemTransaction\\Views\\Item\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Item\\Delete.cshtml",
+              "RelativeToolTip": "ItemTransaction\\Views\\Item\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T11:14:17.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Item\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ItemTransaction\\Views\\Item\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Views\\Item\\Edit.cshtml",
+              "RelativeToolTip": "ItemTransaction\\Views\\Item\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-07T11:14:10.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IItemService.cs",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Interfaces\\IItemService.cs",
+              "RelativeDocumentMoniker": "ItemTransaction\\Interfaces\\IItemService.cs",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Interfaces\\IItemService.cs",
+              "RelativeToolTip": "ItemTransaction\\Interfaces\\IItemService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:13:04.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TransactionController.cs",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Controllers\\TransactionController.cs",
+              "RelativeDocumentMoniker": "ItemTransaction\\Controllers\\TransactionController.cs",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Controllers\\TransactionController.cs",
+              "RelativeToolTip": "ItemTransaction\\Controllers\\TransactionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:13:45.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "ItemTransaction\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "ItemTransaction\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:12:58.191Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ItemService.cs",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Services\\ItemService.cs",
+              "RelativeDocumentMoniker": "ItemTransaction\\Services\\ItemService.cs",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Services\\ItemService.cs",
+              "RelativeToolTip": "ItemTransaction\\Services\\ItemService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:13:15.88Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TransactionService.cs",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Services\\TransactionService.cs",
+              "RelativeDocumentMoniker": "ItemTransaction\\Services\\TransactionService.cs",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Services\\TransactionService.cs",
+              "RelativeToolTip": "ItemTransaction\\Services\\TransactionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:13:26.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TransactionMaster.cs",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Models\\TransactionMaster.cs",
+              "RelativeDocumentMoniker": "ItemTransaction\\Models\\TransactionMaster.cs",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Models\\TransactionMaster.cs",
+              "RelativeToolTip": "ItemTransaction\\Models\\TransactionMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:12:54.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Models\\Item.cs",
+              "RelativeDocumentMoniker": "ItemTransaction\\Models\\Item.cs",
+              "ToolTip": "C:\\Users\\v-ykendre\\source\\repos\\Common Lib\\Console Test app\\ItemTransaction\\ItemTransaction\\Models\\Item.cs",
+              "RelativeToolTip": "ItemTransaction\\Models\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T11:12:42.722Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
